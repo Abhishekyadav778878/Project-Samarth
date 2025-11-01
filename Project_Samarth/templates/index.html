@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Climate Change Impact on Agriculture</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #a8edea, #fed6e3);
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 900px;
+      margin: 50px auto;
+      background: #ffffffc9;
+      border-radius: 15px;
+      padding: 40px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      text-shadow: 1px 1px 3px #ccc;
+    }
+    form {
+      display: flex;
+      justify-content: center;
+      margin: 20px 0;
+    }
+    input[type="text"] {
+      width: 70%;
+      padding: 10px 15px;
+      font-size: 16px;
+      border: 2px solid #2c3e50;
+      border-radius: 8px;
+      outline: none;
+    }
+    button {
+      background: #27ae60;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin-left: 10px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #219150;
+    }
+    .summary {
+      margin-top: 30px;
+      background: #f7f9fa;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    img {
+      display: block;
+      margin: 20px auto;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 14px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🌾 Climate Change Impact on Agriculture 🌦️</h1>
+    <p style="text-align:center; font-size:17px;">
+      Type your query below (e.g.):
+      <br><b>“Compare rainfall in Maharashtra and Karnataka”</b><br>
+      <b>“Trend of Rice yield in Maharashtra”</b>
+    </p>
+
+    <form method="POST">
+      <input type="text" name="q" placeholder="Enter your query..." required>
+      <button type="submit">Analyze</button>
+    </form>
+
+    {% if summary %}
+    <div class="summary">
+      {{ summary|safe }}
+    </div>
+    {% endif %}
+
+    <div class="footer">
+      <p>Project Samarth | Climate Change & Agriculture Analysis | Developed using Flask</p>
+    </div>
+  </div>
+</body>
+</html>
